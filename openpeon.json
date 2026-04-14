@@ -2,29 +2,33 @@
   "cesp_version": "1.0",
   "name": "aoe3",
   "display_name": "Age of Empires III",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": {
     "name": "ebrouwer",
-    "github": "ebrouwer"
+    "github": "eabrouwer3"
   },
   "license": "CC-BY-NC-4.0",
   "language": "en",
+  "icon": "icons/aoe3.png",
   "categories": {
     "session.start": {
       "sounds": [
         {
           "file": "sounds/ExplorerSelect1.ogg",
           "label": "Yes?",
+          "icon": "icons/explorer_drake.png",
           "sha256": "d1d4ab8bee9ae819c7b37d63463ab5cd909dae224a750c5915f643b1709d1b44"
         },
         {
           "file": "sounds/SettlerHail.ogg",
           "label": "Hail",
+          "icon": "icons/settler.png",
           "sha256": "542d83e0a2369f19965ae157467a6c4bd67e4002fd313428f082e25780146c31"
         },
         {
           "file": "sounds/ExplorerSelect3.ogg",
           "label": "Ready",
+          "icon": "icons/explorer_warwick.png",
           "sha256": "e0694923720329a9d1eac20171c7bbce8ebebfe453d57cf1e6b84f5ed446012b"
         },
         {
@@ -39,21 +43,25 @@
         {
           "file": "sounds/ExplorerMove3.ogg",
           "label": "I woll (I will)",
+          "icon": "icons/explorer_drake.png",
           "sha256": "447b59126722e44e124b8c5c84c97f33bcdf7e86fd0bd0ad779aaeef82b3e468"
         },
         {
           "file": "sounds/DragoonRight.ogg",
           "label": "Right",
+          "icon": "icons/dragoon.png",
           "sha256": "de24f04e91d384d81b455d6a0244697cafeed438bb2e27227979836e961b1aad"
         },
         {
           "file": "sounds/HussarAdvance.ogg",
           "label": "Advance!",
+          "icon": "icons/hussar.png",
           "sha256": "795aff89f50205ff983d942b4e8efbd908f347f9aad2e8cc2e59d7b7d2357a1e"
         },
         {
           "file": "sounds/ExplorerMove1.ogg",
           "label": "Yes",
+          "icon": "icons/explorer_warwick.png",
           "sha256": "4ef10c2dc58d1846545bcfc88d99caf6bf4b8318bfbcff4f3ab46b38c28b4cab"
         },
         {
@@ -64,11 +72,13 @@
         {
           "file": "sounds/Taunt13_AttackNow.mp3",
           "label": "Attack now!",
+          "icon": "icons/musketeer.png",
           "sha256": "10600d8d2451d44942050b5593e0ffdc18d0315e1a576f411a4d9b609df20f89"
         },
         {
           "file": "sounds/MusketeerLayOn.ogg",
           "label": "Lay on!",
+          "icon": "icons/musketeer.png",
           "sha256": "5c563291fb24d556b8c54ddd324fb86c87ef579daf94381ba626e466f5a4ad80"
         }
       ]
@@ -78,16 +88,19 @@
         {
           "file": "sounds/Victory.ogg",
           "label": "Victory fanfare",
+          "icon": "icons/victory.png",
           "sha256": "18b477311e96eab5e2514901f7fe9335852e0ff99c17e796e5f7a700d98b5928"
         },
         {
           "file": "sounds/ExplorerClaim.ogg",
           "label": "I claim this land a Great Britain's hearth!",
+          "icon": "icons/explorer_drake.png",
           "sha256": "5b2679cc34f75a835156aa41f6d398e021431d9e973f3483a2568d11439611e9"
         },
         {
           "file": "sounds/ExplorerRevived.ogg",
           "label": "I feel a bit strengthened, now",
+          "icon": "icons/explorer_warwick.png",
           "sha256": "d13fa6c33fd0012381a6fa5e7b62b2b0bdb75a6a1c0ad783de6cf4d19dcd5c32"
         },
         {
@@ -102,6 +115,7 @@
         {
           "file": "sounds/ExplorerDisabled.ogg",
           "label": "I am sorely grieved, I may not steera",
+          "icon": "icons/explorer_drake.png",
           "sha256": "f225e7ef75967b8d7d4de7492c453febe5ac79ded54db5a13f1ef23a579bcb4d"
         },
         {
@@ -126,11 +140,13 @@
         {
           "file": "sounds/ExplorerSelect2.ogg",
           "label": "Commandement?",
+          "icon": "icons/explorer_drake.png",
           "sha256": "c235d6e203c8ba3f8b0f36919611b7675b55e9beda91e27ff6b81ebe7932465f"
         },
         {
           "file": "sounds/SettlerCommandement.ogg",
           "label": "Commandement? (female settler)",
+          "icon": "icons/settler.png",
           "sha256": "030e9b03fe08764b1cad1f3f3b9545740702448b62a95630064aa8973ec86811"
         },
         {
@@ -141,6 +157,7 @@
         {
           "file": "sounds/ExplorerSelect1.ogg",
           "label": "Yes?",
+          "icon": "icons/explorer_warwick.png",
           "sha256": "d1d4ab8bee9ae819c7b37d63463ab5cd909dae224a750c5915f643b1709d1b44"
         }
       ]
@@ -150,6 +167,7 @@
         {
           "file": "sounds/ExplorerDisabled.ogg",
           "label": "I am sorely grieved, I may not steera",
+          "icon": "icons/explorer_warwick.png",
           "sha256": "f225e7ef75967b8d7d4de7492c453febe5ac79ded54db5a13f1ef23a579bcb4d"
         },
         {
@@ -160,6 +178,7 @@
         {
           "file": "sounds/MusketeerIWaste.ogg",
           "label": "I waste! (I kill!)",
+          "icon": "icons/musketeer.png",
           "sha256": "77482c7824d696cf4f6b9a4e686187d9850538bab22455d3fe17f57d3b083ef7"
         }
       ]
